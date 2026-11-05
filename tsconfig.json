@@ -3,7 +3,12 @@
 	"compilerOptions": {
 		"strict": true,
 		"jsx": "react-native",
-		"ignoreDeprecations": "5.0"
+		"ignoreDeprecations": "5.0",
+		"paths": {
+			"@/*": ["./*"],
+			"assets/*": ["./assets/*"],
+			"root/*": ["./*"]
+		}
 	},
 	"include": [
 		"**/*.ts",

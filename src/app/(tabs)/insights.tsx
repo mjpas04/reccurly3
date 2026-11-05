@@ -1,11 +1,12 @@
 import React from 'react'
-import { Text, View } from 'react-native'
+import { Text } from 'react-native'
+import { SafeAreaView as RNSafeAreaView } from 'react-native-safe-area-context'
 
 const insights = () => {
 	return (
-		<View>
+		<RNSafeAreaView className='p-5'>
 			<Text>insights</Text>
-		</View>
+		</RNSafeAreaView>
 	)
 }
 
