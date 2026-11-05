@@ -47,6 +47,7 @@ const TabLayout = () => {
 					bottom: Math.max(insets.bottom, tabCircle.horizontalInset),
 					height: tabCircle.height,
 					marginHorizontal: tabCircle.horizontalInset,
+					marginVertical: tabCircle.verticalInset,
 					borderRadius: tabCircle.radius,
 					backgroundColor: colors.primary,
 					borderTopWidth: 0,

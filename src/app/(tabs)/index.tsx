@@ -13,45 +13,32 @@ cssInterop(RNSafeAreaView, {
 export default function App() {
 	return (
 		<RNSafeAreaView className='flex-1 bg-background p-5'>
-			<Text className='text-xl font-bold text-red-500'>
+			{/* <Text className='text-7xl font-bold text-primary'>
+				Welcome to Nativewind!
+			</Text> */}
+			<Text className='text-7xl font-sans-extrabold text-primary'>
 				Welcome to Nativewind!
 			</Text>
 			<Link href='/onboarding' asChild>
 				<Pressable className=' mt-4 p-4 rounded bg-black'>
-					<Text className='text-sm font-bold text-white'>Go to onboarding</Text>
-				</Pressable>
-			</Link>
-
-			<Link href='/(auth)/SignIn' asChild>
-				<Pressable className=' mt-4 p-4 rounded bg-black'>
-					<Text className='text-sm font-bold text-white'>Go to Sign In</Text>
-				</Pressable>
-			</Link>
-
-			<Link href='/(auth)/SignUp' asChild>
-				<Pressable className=' mt-4 p-4 rounded bg-black'>
-					<Text className='text-sm font-bold text-white'>Go to Sign Up</Text>
-				</Pressable>
-			</Link>
-
-			<Link href='./(tabs)/subscriptions/spotify' asChild>
-				<Pressable className=' mt-4 p-4 rounded bg-black'>
-					<Text className='text-sm font-bold text-white'>
-						Spotify Subscription
+					<Text className='text-sm font-sans-bold text-white'>
+						Go to onboarding
 					</Text>
 				</Pressable>
 			</Link>
 
-			<Link
-				href={{
-					pathname: './(tabs)/subscriptions/[id]',
-					params: { id: 'claude' },
-				}}
-				asChild
-			>
-				<Pressable className=' mt-4 p-4 rounded bg-black'>
-					<Text className='text-sm font-bold text-white'>
-						Claude Max Subscription
+			<Link href='/(auth)/SignIn' asChild>
+				<Pressable className=' mt-4  p-4 rounded bg-black'>
+					<Text className='text-sm font-sans-bold text-white'>
+						Go to Sign In
+					</Text>
+				</Pressable>
+			</Link>
+
+			<Link href='/(auth)/SignUp' asChild>
+				<Pressable className=' mt-4  p-4 rounded bg-black'>
+					<Text className='text-sm font-sans-bold text-white'>
+						Go to Sign Up
 					</Text>
 				</Pressable>
 			</Link>

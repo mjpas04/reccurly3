@@ -36,11 +36,12 @@ export const spacing = {
 
 export const components = {
 	tabCircle: {
-		height: spacing[18],
-		horizontalInset: spacing[5],
+		height: spacing[16],
+		horizontalInset: spacing[12],
+		verticalInset: spacing[12],
 		radius: spacing[8],
-		iconFrame: spacing[12],
-		itemPaddingVertical: spacing[2],
+		iconFrame: spacing[14],
+		itemPaddingVertical: spacing[9],
 	},
 } as const
 
